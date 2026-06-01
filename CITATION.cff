@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "HUG-TTA landslide detection framework"
+message: "If you use this software, please cite the associated Computers & Geosciences manuscript."
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Songcheng
+  - family-names: Dou
+    given-names: Jie
+repository-code: "https://github.com/USERNAME/HUG-TTA-landslide-detection"
+license: MIT
+version: 1.0.0
+date-released: 2026-06-01

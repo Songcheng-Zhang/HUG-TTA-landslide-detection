@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local outputs
+outputs/
+runs/
+logs/
+artifacts/
+checkpoints/
+wandb/
+
+# Large or restricted geospatial/model data
+data/raw/
+data/private/
+*.tif
+*.tiff
+*.tfw
+*.ovr
+*.aux.xml
+*.shp
+*.shx
+*.dbf
+*.prj
+*.sbn
+*.sbx
+*.cpg
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Manuscripts and office files
+*.doc
+*.docx
+*.pdf
+*.ppt
+*.pptx
+*.vsdx
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

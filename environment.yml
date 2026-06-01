@@ -1,0 +1,21 @@
+name: hug-tta
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.10
+  - numpy
+  - pillow
+  - matplotlib
+  - pytorch
+  - torchvision
+  - pyyaml
+  - tqdm
+  - rasterio
+  - geopandas
+  - shapely
+  - scikit-image
+  - scikit-learn
+  - pip
+  - pip:
+      - PyQt5

@@ -1,0 +1,14 @@
+# Public synthetic demo configuration.
+image: examples/demo_synthetic/rgb.png
+alpha: examples/demo_synthetic/alpha.png
+output_dir: examples/demo_synthetic
+gsd_m: 0.12
+target_scale: 384
+t_unc: 0.08
+area_filter_px: 120
+threshold: 0.62
+tile_size: 512
+batch_size: 8
+learning_rate: 1e-6
+alpha_weight: 0.8
+lambda_tv: 0.1

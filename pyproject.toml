@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hug-tta-landslide"
+version = "1.0.0"
+description = "HUG-TTA satellite-to-UAV landslide detection framework"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Songcheng Zhang" },
+  { name = "Jie Dou" }
+]
+dependencies = [
+  "numpy>=1.24",
+  "Pillow>=10.0",
+  "matplotlib>=3.7",
+  "torch>=2.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

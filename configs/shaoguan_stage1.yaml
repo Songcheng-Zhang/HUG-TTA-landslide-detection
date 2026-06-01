@@ -1,0 +1,20 @@
+# Manuscript Stage-I Shaoguan defaults. Restricted data paths are placeholders.
+image: data/private/shaoguan_uav_dom_rgb.png
+alpha: data/private/shaoguan_valid_alpha.png
+output_dir: outputs/shaoguan_stage1
+gsd_m: 0.12
+target_scale: 384
+t_unc: 0.08
+area_filter_px: 1000
+area_filter_m2: 14.4
+tile_size: 512
+stride: 384
+batch_size: 8
+learning_rate: 1e-6
+adaptation_steps: 1
+alpha_weight: 0.8
+lambda_tv: 0.1
+freeze_encoder: true
+adapt_batch_norm: true
+export_geotiff: true
+export_shapefile: true

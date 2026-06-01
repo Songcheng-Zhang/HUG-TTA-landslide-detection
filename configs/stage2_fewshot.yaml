@@ -1,0 +1,13 @@
+# Stage-II limited-label refinement defaults.
+screening_mask: outputs/shaoguan_stage1/prediction_mask.tif
+fewshot_labels: data/private/fewshot_patches
+output_dir: outputs/stage2_fewshot
+backbone: resunet_aspp
+target_scale: 384
+batch_size: 8
+learning_rate: 1e-5
+epochs: 50
+freeze_encoder_initial_epochs: 10
+loss: dice_bce
+export_geotiff: true
+export_shapefile: true
